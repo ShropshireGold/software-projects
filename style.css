@@ -1,0 +1,161 @@
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #1f3c5c;
+    color: white;
+    padding: 20px 8%;
+}
+
+header h1 {
+    margin: 0 0 12px;
+}
+
+main {
+    width: 84%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+h2 {
+    color: #1f3c5c;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 0;
+}
+
+nav a:hover {
+    color: #cfe3f7;
+    text-decoration: underline;
+}
+
+nav span {
+    color: #dce8f3;
+}
+
+/* Search form */
+main form {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+main form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+main form input,
+main form textarea,
+main form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #b8c2cc;
+    border-radius: 5px;
+    font: inherit;
+}
+
+main form button {
+    background-color: #1f3c5c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+main form button:hover {
+    background-color: #315d88;
+}
+
+main form a {
+    display: inline-block;
+    margin-left: 12px;
+    color: #1f3c5c;
+}
+
+/* Project cards */
+article {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #1f3c5c;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+article h3 {
+    margin-top: 0;
+    color: #1f3c5c;
+}
+
+article a {
+    color: #1f3c5c;
+    font-weight: bold;
+}
+
+article a:hover {
+    color: #315d88;
+}
+
+/* Responsive design */
+@media (max-width: 700px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    main {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    main form {
+        padding: 15px;
+    }
+
+    article {
+        padding: 18px;
+    }
+
+    main form button,
+    main form a {
+        margin-top: 5px;
+    }
+}
